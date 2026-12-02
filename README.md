@@ -6,8 +6,6 @@ I'm a [NixOS user](https://github.com/Cooperly/NixOS), and can perform administr
 
 # Notable Projects
 
-you will most likely know me from the following public-facing things that I've worked on, though I cannot show all my work unfortunately due to some projects being closed-source.
-
 ## Game Servers
 
 - [Protobit](https://protobit.space)
