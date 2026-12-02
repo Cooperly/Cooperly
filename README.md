@@ -34,7 +34,7 @@ I'm a [NixOS user](https://github.com/Cooperly/NixOS) and can perform server adm
 - [v2flags](https://github.com/Cooperly/v2flags)
   - some Java flags I worked on for Protobit Vanilla+, revolving around using ZGC (default for Minecraft now), [GraalVM](https://www.graalvm.org/), and probably a bunch of boilerplate with some useful flags sprinkled in if I'm gonna be honest lmao
 - [dotfiles](https://github.com/Cooperly/dotfiles)
-  - NOTE: Superseded by my [NixOS Config](https://github.com/Cooperly/NixOS) with [home-manager](https://github.com/nix-community/home-manager)! When I push it to GitHub...
+  - NOTE: superseded by my [NixOS Config](https://github.com/Cooperly/NixOS) with [home-manager](https://github.com/nix-community/home-manager)! when I push it to GitHub...
   - really basic dotfiles for my niri and waybar (somewhat inspired by [GNOME](https://www.gnome.org/)) setup for others to use as a baseline, with some terminal theming sprinkled in. It's primarily centered around every app taking full focus with no obstructions, with unlimited horizontal space (for the same type of applications) and vertical space (for workspaces) to switch applications quickly without having to mess with floating windows, while keeping things organized.
 - [NSC-Forked](https://github.com/Cooperly/NSC-Forked)
   - a fork of NullscapeShopCalculator with changes to make it easier to play runs my way.
